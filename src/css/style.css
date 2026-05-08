@@ -1,0 +1,125 @@
+html{
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+body h1{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px 30px;
+  background: linear-gradient(110deg,rgba(6, 91, 161, 0.788) 20%, rgba(6, 91, 161, 0.322) 90%);
+  color: #fff;
+  text-shadow: 1px 1px 10px #304463;
+  font-size: 20px;
+  border-radius: 0px 0px 30px 30px;
+}
+
+main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto 0px;
+}
+
+img {
+  width: 300px;
+}
+
+div.wrapper {
+  position: relative;
+  display: grid;
+  place-items: center;
+  animation: rotacaoWrapper 3s ease-in-out alternate infinite;
+}
+.wrapper p {
+  position: absolute;
+  z-index: -1;
+  color: rgb(48, 68, 99);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+  font-weight: 600;
+  font-size: 60px;
+  text-shadow: 3px 0px rgb(82, 209, 226);
+  animation: moveTexto 3s ease-in-out alternate infinite;
+}
+
+.wrapper p:after{
+  position: absolute;
+  content: '⚽';
+  font-size: 80px;
+  animation: alteraTexto 24s linear normal infinite;
+  text-align: center;
+  
+}
+
+
+@keyframes rotacaoWrapper {
+  0% {
+    scale: 0.5;
+  }
+
+  50% {
+    scale: 1;
+    rotate: 1turn;
+    transform: translate(0px);
+  }
+
+  65% {
+    transform: translate(-350px);
+  }
+
+  100% {
+    scale: 1;
+    rotate: 1turn;
+    transform: translate(-350px);
+  }
+}
+
+@keyframes moveTexto {
+  0% {
+    scale: 0.5;
+  }
+  
+  50% {
+    scale: 1;
+    rotate: 1turn;
+    transform: translate(0px);
+  }
+  
+  65% {
+    transform: translate(350px);
+  }
+
+  100% {
+    scale: 1;
+    rotate: 1turn;
+    transform: translate(350px);
+  }
+}
+
+@keyframes alteraTexto{
+  0%{
+    font-size: 60px;
+    content: 'K.Jorge';
+  }
+
+  50%{
+    content: 'M.Pereira';
+  }
+
+  60%{
+    content: 'F.Bruno';
+    font-size: 60px;
+  }
+
+  100%{
+    font-size: 60px;
+  }
+}
