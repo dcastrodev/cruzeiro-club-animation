@@ -2,12 +2,10 @@
 
 Este projeto explora o poder das animações em CSS puro. Através de **Keyframes**, o escudo do Cruzeiro percorre a tela utilizando as propriedades  **scale, rotate e translate**. Além disso, o projeto conta com uma alternância dinâmica dos nomes dos jogadores, realizada via manipulação de **conteúdo no CSS**.
 
+## 📍 Live Demo
+Veja o projeto no seu navegador:
 
-### 🚀 Demonstração
-
-Visualize o projeto em funcionamento através do link abaixo:
-
-<a href="https://dcastrodev.github.io/cruzeiro-club/">🔗 Live Demo</a>
+<a href="https://dcastrodev.github.io/cruzeiro-club-animation/"><strong>🔗 Click to View</strong></a>
 
 
 ## Tecnologias utilizadas
